@@ -1,0 +1,7 @@
+* text=auto
+*.png binary
+*.spv binary
+*.glb binary
+*.md text eol=lf
+*.comp text eol=lf
+*.glsl text eol=lf

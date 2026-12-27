@@ -1,0 +1,334 @@
+{
+  "ao": true,
+  "bloom": true,
+  "exposure": 1.0,
+  "format": 1,
+  "fxaa": true,
+  "gravity": -9.8100004196167,
+  "master": 1.0,
+  "nodes": [
+    {
+      "asset": "",
+      "body": true,
+      "color": [
+        0.12999999523162842,
+        0.1599999964237213,
+        0.20999999344348907
+      ],
+      "dynamic": false,
+      "emission": 0.0,
+      "id": 1,
+      "keys": [],
+      "loop": false,
+      "metallic": 0.11999999731779099,
+      "name": "Studio floor",
+      "parent": 0,
+      "position": [
+        0.0,
+        -0.11999999731779099,
+        0.0
+      ],
+      "prefab": "",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "roughness": 0.3499999940395355,
+      "scale": [
+        24.0,
+        0.20000000298023224,
+        24.0
+      ],
+      "script": "",
+      "shape": 3,
+      "sound": "",
+      "speed": 1.0,
+      "trigger": false,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true,
+      "volume": 0.5
+    },
+    {
+      "asset": "",
+      "body": true,
+      "color": [
+        0.23999999463558197,
+        0.30000001192092896,
+        0.4000000059604645
+      ],
+      "dynamic": false,
+      "emission": 0.0,
+      "id": 2,
+      "keys": [],
+      "loop": false,
+      "metallic": 0.11999999731779099,
+      "name": "Plinth",
+      "parent": 0,
+      "position": [
+        0.0,
+        0.18000000715255737,
+        0.0
+      ],
+      "prefab": "",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "roughness": 0.3499999940395355,
+      "scale": [
+        3.200000047683716,
+        0.4000000059604645,
+        3.200000047683716
+      ],
+      "script": "",
+      "shape": 1,
+      "sound": "",
+      "speed": 1.0,
+      "trigger": false,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true,
+      "volume": 0.5
+    },
+    {
+      "asset": "",
+      "body": false,
+      "color": [
+        0.25,
+        0.5400000214576721,
+        0.949999988079071
+      ],
+      "dynamic": false,
+      "emission": 0.0,
+      "id": 3,
+      "keys": [],
+      "loop": false,
+      "metallic": 0.550000011920929,
+      "name": "Rotor",
+      "parent": 0,
+      "position": [
+        0.0,
+        1.649999976158142,
+        0.0
+      ],
+      "prefab": "",
+      "rotation": [
+        25.0,
+        34.0,
+        14.0
+      ],
+      "roughness": 0.23999999463558197,
+      "scale": [
+        1.5499999523162842,
+        1.5499999523162842,
+        1.5499999523162842
+      ],
+      "script": "Rotator",
+      "shape": 1,
+      "sound": "",
+      "speed": 1.0,
+      "trigger": false,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true,
+      "volume": 0.5
+    },
+    {
+      "asset": "",
+      "body": true,
+      "color": [
+        1.0,
+        0.36000001430511475,
+        0.11999999731779099
+      ],
+      "dynamic": true,
+      "emission": 0.0,
+      "id": 4,
+      "keys": [],
+      "loop": false,
+      "metallic": 0.75,
+      "name": "Copper",
+      "parent": 0,
+      "position": [
+        2.5,
+        1.7999999523162842,
+        0.0
+      ],
+      "prefab": "",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "roughness": 0.3499999940395355,
+      "scale": [
+        1.649999976158142,
+        1.649999976158142,
+        1.649999976158142
+      ],
+      "script": "",
+      "shape": 2,
+      "sound": "",
+      "speed": 1.0,
+      "trigger": false,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true,
+      "volume": 0.5
+    },
+    {
+      "asset": "",
+      "body": false,
+      "color": [
+        0.8199999928474426,
+        0.8999999761581421,
+        1.0
+      ],
+      "dynamic": false,
+      "emission": 0.0,
+      "id": 5,
+      "keys": [],
+      "loop": false,
+      "metallic": 0.11999999731779099,
+      "name": "Porcelain",
+      "parent": 0,
+      "position": [
+        -2.450000047683716,
+        0.6800000071525574,
+        0.6000000238418579
+      ],
+      "prefab": "",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "roughness": 0.3499999940395355,
+      "scale": [
+        1.399999976158142,
+        1.399999976158142,
+        1.399999976158142
+      ],
+      "script": "",
+      "shape": 2,
+      "sound": "",
+      "speed": 1.0,
+      "trigger": false,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true,
+      "volume": 0.5
+    },
+    {
+      "asset": "",
+      "body": false,
+      "color": [
+        1.0,
+        0.9200000166893005,
+        0.800000011920929
+      ],
+      "dynamic": false,
+      "emission": 0.0,
+      "id": 6,
+      "keys": [],
+      "loop": false,
+      "metallic": 0.11999999731779099,
+      "name": "Key light",
+      "parent": 0,
+      "position": [
+        -4.0,
+        7.0,
+        3.0
+      ],
+      "prefab": "",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "roughness": 0.3499999940395355,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "script": "",
+      "shape": 6,
+      "sound": "",
+      "speed": 1.0,
+      "trigger": false,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true,
+      "volume": 0.5
+    },
+    {
+      "asset": "",
+      "body": false,
+      "color": [
+        0.25,
+        0.5400000214576721,
+        0.949999988079071
+      ],
+      "dynamic": false,
+      "emission": 0.0,
+      "id": 7,
+      "keys": [],
+      "loop": false,
+      "metallic": 0.11999999731779099,
+      "name": "Main camera",
+      "parent": 0,
+      "position": [
+        6.0,
+        4.699999809265137,
+        9.0
+      ],
+      "prefab": "",
+      "rotation": [
+        -19.350000381469727,
+        33.689998626708984,
+        0.0
+      ],
+      "roughness": 0.3499999940395355,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "script": "",
+      "shape": 5,
+      "sound": "",
+      "speed": 1.0,
+      "trigger": false,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true,
+      "volume": 0.5
+    }
+  ],
+  "shadows": true
+}

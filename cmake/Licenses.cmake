@@ -1,0 +1,7 @@
+install(FILES LICENSE DESTINATION .)
+foreach(name cgltf gizmo glfw glm imgui jolt json miniaudio stb volk vulkan)
+  file(GLOB license LIST_DIRECTORIES false "third_party/${name}/LICENSE*" "third_party/${name}/copying.txt")
+  install(FILES ${license} DESTINATION licenses/${name})
+endforeach()
+install(DIRECTORY third_party/vulkan/LICENSES DESTINATION licenses/vulkan)
+install(FILES third_party/glad/include/glad/gl.h DESTINATION licenses/glad)

@@ -1,0 +1,9 @@
+.tools/
+build*/
+*.log
+.cache/
+compile_commands.json
+NexusLayout.ini
+package/
+*.zip
+nexus-live-*
